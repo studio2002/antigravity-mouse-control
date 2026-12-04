@@ -1,0 +1,8 @@
+{
+  "pipWidth": 540,
+  "cornerRadius": 14,
+  "showBottomHud": false,
+  "trailLifetime": 0.28,
+  "moveDurationScale": 1.0,
+  "theme": "scifi-cyan"
+}

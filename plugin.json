@@ -1,0 +1,14 @@
+{
+  "name": "computer-use",
+  "displayName": "Computer Use",
+  "version": "1.0.0",
+  "description": "为 Google Antigravity 提供 macOS 原生鼠标和桌面操控，支持 120Hz 科幻流光鼠标轨迹、无边框实时画中画、无障碍元素编号点击和最高 120fps 屏幕录制。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "打开备忘录新建一条今日待办清单",
+    "检查 Computer Use 的辅助功能与屏幕录制权限状态",
+    "查看当前桌面上打开了哪些应用窗口并帮我整理操作"
+  ],
+  "license": "MIT",
+  "repository": "https://github.com/studio2002/antigravity-mouse-control"
+}
